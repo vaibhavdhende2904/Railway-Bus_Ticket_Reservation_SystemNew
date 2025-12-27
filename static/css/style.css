@@ -1,0 +1,279 @@
+/* ================================
+   GLOBAL STYLES
+================================= */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+    background: #f4f7fb;
+    color: #333;
+}
+
+/* ================================
+   NAVBAR
+================================= */
+.navbar {
+    background: linear-gradient(90deg, #0066ff, #0047cc);
+    color: white;
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+.navbar h2 {
+    margin: 0;
+    font-weight: 600;
+    font-size: 22px;
+    letter-spacing: 0.5px;
+}
+
+.nav-links a,
+.back-btn,
+.logout-btn {
+    color: white;
+    margin-left: 15px;
+    text-decoration: none;
+    font-weight: 500;
+    padding: 8px 14px;
+    border-radius: 6px;
+    transition: all 0.3s ease;
+}
+
+.nav-links a:hover {
+    background: rgba(255,255,255,0.2);
+}
+
+.logout-btn {
+    background: #ff3b3b;
+}
+
+.logout-btn:hover {
+    background: #d63030;
+}
+
+.back-btn {
+    background: #333;
+}
+
+.back-btn:hover {
+    background: #111;
+}
+
+/* ================================
+   AUTH PAGES (LOGIN / REGISTER)
+================================= */
+.auth-body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: linear-gradient(120deg, #e8f0ff, #f4f7fb);
+}
+
+.auth-card {
+    background: white;
+    padding: 35px 40px;
+    width: 360px;
+    border-radius: 14px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+    text-align: center;
+}
+
+.auth-card h2 {
+    margin-bottom: 20px;
+    color: #0066ff;
+}
+
+.auth-card input {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 15px;
+}
+
+.btn-primary {
+    width: 100%;
+    padding: 12px;
+    background: #0066ff;
+    color: white;
+    font-size: 16px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-top: 12px;
+    transition: 0.3s;
+}
+
+.btn-primary:hover {
+    background: #004fcc;
+}
+
+.auth-link {
+    margin-top: 15px;
+    font-size: 14px;
+}
+
+/* ================================
+   HOME PAGE
+================================= */
+.center-box {
+    width: 60%;
+    margin: 70px auto;
+    background: white;
+    padding: 45px;
+    text-align: center;
+    border-radius: 14px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.12);
+}
+
+.center-box h1 {
+    color: #0066ff;
+}
+
+.button-group {
+    margin-top: 35px;
+}
+
+.btn {
+    background: #0066ff;
+    color: white;
+    padding: 12px 28px;
+    margin: 10px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 16px;
+    display: inline-block;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #004fcc;
+}
+
+/* ================================
+   LIST PAGES (BUS / TRAIN TABLE)
+================================= */
+.list-container {
+    width: 92%;
+    margin: 40px auto;
+    background: white;
+    padding: 30px;
+    border-radius: 14px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.12);
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+table th {
+    background: #0066ff;
+    color: white;
+    padding: 14px;
+    font-size: 15px;
+    text-align: left;
+}
+
+table td {
+    padding: 14px;
+    border-bottom: 1px solid #eee;
+}
+
+table tr:hover {
+    background: #f2f6ff;
+}
+
+.btn-small {
+    background: #28a745;
+    padding: 7px 14px;
+    color: white;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.btn-small:hover {
+    background: #1e7e34;
+}
+
+/* ================================
+   BOOKINGS PAGE (REALTIME LOOK)
+================================= */
+.booking-card {
+    background: white;
+    padding: 20px 25px;
+    border-radius: 14px;
+    box-shadow: 0 8px 18px rgba(0,0,0,0.1);
+    margin-bottom: 20px;
+}
+
+.route {
+    font-weight: 600;
+    font-size: 16px;
+}
+
+.price {
+    font-size: 18px;
+    font-weight: 600;
+    color: #0066ff;
+}
+
+.status-confirmed {
+    background: #d4edda;
+    color: #155724;
+    padding: 5px 14px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.status-cancelled {
+    background: #f8d7da;
+    color: #721c24;
+    padding: 5px 14px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+/* ================================
+   BOOKING INPUT FORMS
+================================= */
+.center-box form input {
+    width: 60%;
+    padding: 12px;
+    margin: 15px 0;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 16px;
+}
+
+/* ================================
+   RESPONSIVE DESIGN
+================================= */
+@media (max-width: 768px) {
+    .center-box {
+        width: 90%;
+    }
+
+    .auth-card {
+        width: 90%;
+    }
+
+    table th,
+    table td {
+        font-size: 13px;
+        padding: 10px;
+    }
+
+    .navbar {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
